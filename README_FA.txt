@@ -35,3 +35,12 @@
 - پیش از استفاده واقعی، با سفارش آزمایشی و مبلغ کم، تمام مراحل را امتحان کن.
 - این نسخه پرداخت را به‌صورت دستی تأیید می‌کند؛ رسید به‌تنهایی اثبات قطعی پرداخت نیست.
 - فایل دیتابیس `orders.sqlite3` را مرتب پشتیبان‌گیری کن.
+
+
+## تنظیم برای Render Web Service (نسخه آزمایشی)
+- Build Command: `pip install -r requirements.txt`
+- Start Command: `python bot.py`
+- Environment Variables: `BOT_TOKEN`, `ADMIN_ID`, `CARD_NUMBER`, `CARDHOLDER`
+- Health Check Path (اگر خواسته شد): `/health`
+
+نکته: پلن رایگان Render ممکن است پس از بی‌کاری سرویس را متوقف کند. همچنین فایل SQLite روی فضای موقت ممکن است با redeploy یا restart از بین برود؛ برای فروش واقعی و نگهداری مطمئن سفارش‌ها، ذخیره‌سازی پایدار لازم است.
